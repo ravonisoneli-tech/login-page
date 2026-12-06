@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Connexion — Swaply</title>
+
+  <link rel="stylesheet" href="login.css">
+</head>
+<body>
+
+  <main class="login-card">
+    <p class="eyebrow">Votre espace, en un clic</p>
+    <h1>Heureux de vous revoir</h1>
+    <p class="subtitle">Connectez-vous pour retrouver votre espace personnel.</p>
+
+    <form id="loginForm" novalidate>
+
+      <div class="field">
+        <label for="email">Adresse e-mail</label>
+        <input type="email" id="email" name="email" placeholder="vous@exemple.fr" autocomplete="email" required>
+        <p class="error" id="emailError" role="alert"></p>
+      </div>
+
+      <div class="field">
+        <label for="phone">Numéro de téléphone</label>
+        <input type="tel" id="phone" name="phone" placeholder="Ex. : +33 6 12 34 56 78" autocomplete="tel" required>
+        <p class="error" id="phoneError" role="alert"></p>
+      </div>
+
+      <div class="field">
+        <label for="password">Mot de passe</label>
+        <div class="password-wrap">
+          <input type="password" id="password" name="password" placeholder="Saisissez votre mot de passe" autocomplete="current-password" required>
+          <button type="button" class="toggle-password" id="togglePassword" aria-label="Afficher le mot de passe" aria-pressed="false">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/>
+              <circle cx="12" cy="12" r="3"/>
+              <line class="eye-slash" x1="3" y1="3" x2="21" y2="21"/>
+            </svg>
+          </button>
+        </div>
+        <p class="error" id="passwordError" role="alert"></p>
+      </div>
+
+      <div class="options">
+        <label class="remember">
+          <input type="checkbox" id="remember" name="remember">
+          <span>Rester connecté</span>
+        </label>
+        <a href="mot-de-passe-oublie.html" class="link">Mot de passe oublié ?</a>
+      </div>
+
+      <button type="submit" class="btn-submit">Se connecter</button>
+    </form>
+
+    <p class="signup">Pas encore de compte ? <a href="inscription.html" class="link">Créer un compte</a></p>
+  </main>
+
+  <script src="login.js"></script>
+</body>
+</html>

@@ -1,0 +1,29 @@
+/* Styles propres à la page d'inscription.
+   À charger APRÈS login.css, qui fournit tout le reste (carte, champs, bouton...). */
+
+.hint {
+  margin: 6px 0 0;
+  font-size: 0.82rem;
+  color: var(--muted);
+}
+
+/* La case des conditions n'a pas de label au-dessus */
+.terms-field {
+  margin: 4px 0 26px;
+}
+
+.terms-field .remember {
+  align-items: flex-start;
+  font-size: 0.93rem;
+}
+
+.terms-field .remember input {
+  flex-shrink: 0;
+  margin-top: 1px;
+}
+
+/* Case non cochée au moment de l'envoi */
+.terms-field.invalid .remember input {
+  outline: 2px solid var(--danger);
+  outline-offset: 1px;
+}
